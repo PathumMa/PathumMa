@@ -13,9 +13,16 @@
 
 ## 🛠️ About Me
 
-- 🔧 I work as an **DevOps and Cloud infrastructure Engineer**, solving real-world problems in banking-related systems.
+- 🔧 I work as an **DevOps and Cloud Engineer**, solving real-world problems in banking-related systems.
 - 🌐 I'm passionate about **Cloud Engineering**, **DevOps**, and building **automated infrastructure**.
-- ☁️ Certified in **AZ-900** | Completed **AWS Cloud Essentials**.
+- ☁️ Certified in **AZ-900** | **Huawei HCCDA** | Completed **AWS Cloud Essentials**.
+
+  <a href="https://certdirectory.io/profile/pathum?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/pathum.svg?style=card&theme=dark">
+    <img alt="Pathum Malinga Mahalekam on CertDirectory" src="https://certdirectory.io/badge/pathum.svg?style=card">
+  </picture>
+</a>
   
 <hr>
 <br>
